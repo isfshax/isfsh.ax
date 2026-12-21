@@ -50,7 +50,7 @@ jobs:
         # clean up defuse
         cd sd
         rm  wiiu/ios_plugins/5debug.ipx
-        mv boot1_slccmpt.img boot1now.img
+        cp fw.img boot1now.img
         
         # add isfshax files
         wget https://github.com/isfshax/wafel_isfshax_patch/releases/latest/download/5isfshax.ipx -O wiiu/ios_plugins/5isfshax.ipx
